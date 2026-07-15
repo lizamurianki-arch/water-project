@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Water Supply Management</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Water Supply Management System</h1>
+        <p>Report water supply issues and track responses.</p>
+        <h2>Report a problem</h2>
+        <form id="complaintForm">
+            <input type="text" id="name" placeholder="Your Name" required><br><br>
+            <input type="text" id="location" placeholder="Your Location" required><br><br>
+            <select id="issue">
+                <option>Leakage</option>
+                <option>No water</option>
+                <option>Billing Issue</option>
+            </select><br><br>
+            <button type="submit">Submit Complaint</button>
+        </form>
+        <h2>Submitted Complaint</h2>
+        <ul id="ComplaintList"></ul>
+        <script src="script.js"></script>
+    </body>
+</html>
